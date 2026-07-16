@@ -1,0 +1,36 @@
+{
+  "name": "backend",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Support Ticket Management System — Express API",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "lint": "eslint .",
+    "seed": "tsx src/scripts/seed.ts",
+    "verify:errors": "tsx src/scripts/verify-error-handling.ts",
+    "test:unit": "node --import tsx --test src/domain/**/*.test.ts src/validators/**/*.test.ts",
+    "test:integration": "node --import ./src/test/setup/register.ts --import tsx --test --test-concurrency=1 src/test/integration/**/*.test.ts",
+    "test": "npm run test:unit && npm run test:integration",
+    "smoke:api": "tsx src/scripts/smoke-api.ts"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "16.5.0",
+    "express": "5.1.0",
+    "mongoose": "8.14.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.24.0",
+    "@types/cors": "^2.8.19",
+    "@types/express": "5.0.1",
+    "@types/node": "22.14.1",
+    "eslint": "9.24.0",
+    "eslint-config-prettier": "10.1.2",
+    "tsx": "4.19.3",
+    "typescript": "5.8.3",
+    "typescript-eslint": "8.30.1"
+  }
+}
