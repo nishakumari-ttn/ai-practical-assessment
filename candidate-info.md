@@ -6,8 +6,8 @@ Primary Technology Stack: React 19, Vite 6, TypeScript, React Router (frontend);
 
 Primary AI Tool Used: Cursor  
 Project Option Selected: Support Ticket Management System — Core  
-Assessment Start Date: 13/07/2026  
-Submission Date: *(complete before submission)*
+Assessment Start Date: 12/07/2026  
+Submission Date: 16/07/2026
 
 ---
 
