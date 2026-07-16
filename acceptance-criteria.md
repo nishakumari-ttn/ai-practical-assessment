@@ -139,7 +139,11 @@ Leave a box unchecked until verified in your environment. Documented test runs i
 
 ---
 
-## Known gaps and ambiguities
+## Edge cases and failure scenarios
+
+Detailed planning analysis (expected behavior, recovery paths, test coverage, and gaps) lives in [requirements-analysis.md § Edge Cases and Failure Scenarios](./requirements-analysis.md). Use alongside the checkboxes above when evaluating robustness beyond Core happy paths.
+
+---
 
 | Topic | Notes |
 |-------|-------|
